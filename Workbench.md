@@ -128,7 +128,7 @@ Will try and craft one unit of the specified recipe. The [`crafted`](#crafted) e
 Will set the current recipe for this peripheral.
 <dl>
 <dt>Parameters</dt>
-<dd><code>recipe</code> a table containing the definition of the recipe. The recipe can also be obtained from a connected [`RecipeStorage`](0RecipeStorage.md) using the [`RecipeStorage.getRecipe(name)`](0RecipeStorage.md#getRecipe(name)) method.</dd>
+<dd><code>recipe</code> a table containing the definition of the recipe. The recipe can also be obtained from a connected [`RecipeStorage`](RecipeStorage) using the [`RecipeStorage.getRecipe(id)`](RecipeStorage#getRecipe(id)) method.</dd>
 <dt>Returns</dt>
 <dd> `true` if the recipe was successfully defined.</dd>
 </dl>

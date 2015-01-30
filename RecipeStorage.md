@@ -1,4 +1,4 @@
-This block allows you to store recipes on its internal HDD. The interface is similar to that of a vanilla crafting table. This block is only usable when connected to a Computer. You must have all the items required for the recipe and they are consumed when storing the recipe.The [`recipe_changed`](#recipe_changed) event is fired when a valid recipe has been defined. To save the recipe you need to call the [`storeRecipe()`](#storeRecipe()) method from a connected Computer.The [``](#) method can be used to load a recipe in to a variable. That variable can then be used to [`Workbench.setRecipe(recipe)`](0Workbench.md#setRecipe(recipe)) on a connected [`Workbench`](0Workbench.md) .
+This block allows you to store recipes on its internal HDD. The interface is similar to that of a vanilla crafting table. This block is only usable when connected to a Computer. You must have all the items required for the recipe and they are consumed when storing the recipe.The [`recipe_changed`](#recipe_changed) event is fired when a valid recipe has been defined. To save the recipe you need to call the [`storeRecipe()`](#storeRecipe()) method from a connected Computer.The [`getRecipe(id)`](#getRecipe(id)) method can be used to load a recipe in to a variable. That variable can then be used to [`Workbench.setRecipe(recipe)`](Workbench#setRecipe(recipe)) on a connected [`Workbench`](Workbench) .
 
 
 ##API##
@@ -15,8 +15,8 @@ This block allows you to store recipes on its internal HDD. The interface is sim
 </tr>
 <tr>
 <tr>
-<td>list</td>
-<td><a href="#getRecipe(name)"><code>getRecipe(name)</code></a> </td>
+<td>recipe</td>
+<td><a href="#getRecipe(id)"><code>getRecipe(id)</code></a> </td>
 </tr>
 </tr>
 <tr>
@@ -46,13 +46,13 @@ This block allows you to store recipes on its internal HDD. The interface is sim
 </table>
 
 ###Method Detail###
-<a name="getRecipe(name)"></a>
+<a name="getRecipe(id)"></a>
 
 ####getRecipe####
 
 <dl>
 <dt>Parameters</dt>
-<dd><code>name</code> </dd>
+<dd><code>id</code> </dd>
 <dt>Returns</dt>
 <dd></dd>
 </dl>
