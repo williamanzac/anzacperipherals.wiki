@@ -10,27 +10,26 @@ This peripheral can use it internal power to teleport any turtle next to it. It 
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
-<td>list</td>
-<td><a href="#getTargets()"><code>getTargets()</code></a> Get a list of the currently configured targets.</td>
+<td><a href="#getTargets()"><code>getTargets()</code></a></td>
+<td>Get a list of the currently configured targets.</td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td></td>
-<td><a href="#teleport(index)"><code>teleport(index)</code></a> Teleport a turtle next to this peripheral to the specified target.</td>
+<td><a href="#teleport(index)"><code>teleport(index)</code></a></td>
+<td>Teleport a turtle next to this peripheral to the specified target.</td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="getTargets()"></a>
-
-####getTargets####
+<code>list getTargets()</code>
 Get a list of the currently configured targets.
 <dl>
 <dt>Returns</dt>
@@ -38,8 +37,7 @@ Get a list of the currently configured targets.
 </dl>
 
 <a name="teleport(index)"></a>
-
-####teleport####
+<code>teleport(index)</code>
 Teleport a turtle next to this peripheral to the specified target.
 <dl>
 <dt>Parameters</dt>

@@ -10,33 +10,32 @@
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
-<td>array</td>
-<td><a href="#contents()"><code>contents()</code></a> Will return a table containing the uuid and count of each item in the internal cache.</td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#routeTo(amount, index, toDir)"><code>routeTo(amount, index, toDir)</code></a> </td>
+<td><a href="#contents()"><code>contents()</code></a></td>
+<td>Will return a table containing the uuid and count of each item in the internal cache.</td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>number</td>
-<td><a href="#routeTo(amount, index, insertDir, toDir)"><code>routeTo(amount, index, insertDir, toDir)</code></a> </td>
+<td><a href="#routeTo(amount, index, toDir)"><code>routeTo(amount, index, toDir)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#routeTo(amount, index, insertDir, toDir)"><code>routeTo(amount, index, insertDir, toDir)</code></a></td>
+<td></td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="contents()"></a>
-
-####contents####
+<code>array contents()</code>
 Will return a table containing the uuid and count of each item in the internal cache.
 <dl>
 <dt>Returns</dt>
@@ -44,8 +43,7 @@ Will return a table containing the uuid and count of each item in the internal c
 </dl>
 
 <a name="routeTo(amount, index, toDir)"></a>
-
-####routeTo####
+<code>number routeTo(amount, index, toDir)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -57,8 +55,7 @@ Will return a table containing the uuid and count of each item in the internal c
 </dl>
 
 <a name="routeTo(amount, index, insertDir, toDir)"></a>
-
-####routeTo####
+<code>number routeTo(amount, index, insertDir, toDir)</code>
 
 <dl>
 <dt>Parameters</dt>

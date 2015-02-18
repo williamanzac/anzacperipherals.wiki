@@ -10,33 +10,32 @@
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
-<td>list</td>
-<td><a href="#contents()"><code>contents()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#routeTo(amount, toDir, slot)"><code>routeTo(amount, toDir, slot)</code></a> </td>
+<td><a href="#contents()"><code>contents()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>number</td>
-<td><a href="#routeTo(amount, insertDir, toDir, slot)"><code>routeTo(amount, insertDir, toDir, slot)</code></a> </td>
+<td><a href="#routeTo(amount, toDir, slot)"><code>routeTo(amount, toDir, slot)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#routeTo(amount, insertDir, toDir, slot)"><code>routeTo(amount, insertDir, toDir, slot)</code></a></td>
+<td></td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="contents()"></a>
-
-####contents####
+<code>list contents()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -44,8 +43,7 @@
 </dl>
 
 <a name="routeTo(amount, toDir, slot)"></a>
-
-####routeTo####
+<code>number routeTo(amount, toDir, slot)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -57,8 +55,7 @@
 </dl>
 
 <a name="routeTo(amount, insertDir, toDir, slot)"></a>
-
-####routeTo####
+<code>number routeTo(amount, insertDir, toDir, slot)</code>
 
 <dl>
 <dt>Parameters</dt>

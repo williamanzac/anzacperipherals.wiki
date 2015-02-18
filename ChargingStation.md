@@ -10,27 +10,26 @@ This peripheral will transfer it's internal power to any turtles parked next to 
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
-<td>number</td>
-<td><a href="#getEnergyStored()"><code>getEnergyStored()</code></a> Get the amount of stored energy inside of this peripheral.</td>
+<td><a href="#getEnergyStored()"><code>getEnergyStored()</code></a></td>
+<td>Get the amount of stored energy inside of this peripheral.</td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>number</td>
-<td><a href="#getMaxEnergyStored()"><code>getMaxEnergyStored()</code></a> Get the maximum amount of energy that can be stored inside of this peripheral.</td>
+<td><a href="#getMaxEnergyStored()"><code>getMaxEnergyStored()</code></a></td>
+<td>Get the maximum amount of energy that can be stored inside of this peripheral.</td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="getEnergyStored()"></a>
-
-####getEnergyStored####
+<code>number getEnergyStored()</code>
 Get the amount of stored energy inside of this peripheral.
 <dl>
 <dt>Returns</dt>
@@ -38,8 +37,7 @@ Get the amount of stored energy inside of this peripheral.
 </dl>
 
 <a name="getMaxEnergyStored()"></a>
-
-####getMaxEnergyStored####
+<code>number getMaxEnergyStored()</code>
 Get the maximum amount of energy that can be stored inside of this peripheral.
 <dl>
 <dt>Returns</dt>

@@ -10,92 +10,90 @@
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
+<td><a href="#brewPotion()"><code>brewPotion()</code></a></td>
 <td></td>
-<td><a href="#brewPotion()"><code>brewPotion()</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#canBrewPotion()"><code>canBrewPotion()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#canOutput()"><code>canOutput()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
+<td><a href="#canBrewPotion()"><code>canBrewPotion()</code></a></td>
 <td></td>
-<td><a href="#fillBottles()"><code>fillBottles()</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>table</td>
-<td><a href="#getIngredients()"><code>getIngredients()</code></a> </td>
+<td><a href="#canOutput()"><code>canOutput()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>list</td>
-<td><a href="#getPotionEffects()"><code>getPotionEffects()</code></a> </td>
+<td><a href="#fillBottles()"><code>fillBottles()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>string</td>
-<td><a href="#getPotionName()"><code>getPotionName()</code></a> </td>
+<td><a href="#getIngredients()"><code>getIngredients()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#hasBottles()"><code>hasBottles()</code></a> </td>
+<td><a href="#getPotionEffects()"><code>getPotionEffects()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#hasIngredients()"><code>hasIngredients()</code></a> </td>
+<td><a href="#getPotionName()"><code>getPotionName()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#hasWater()"><code>hasWater()</code></a> </td>
+<td><a href="#hasBottles()"><code>hasBottles()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#isValidPotion()"><code>isValidPotion()</code></a> </td>
+<td><a href="#hasIngredients()"><code>hasIngredients()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#setIngredients(stacks)"><code>setIngredients(stacks)</code></a> </td>
+<td><a href="#hasWater()"><code>hasWater()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#isValidPotion()"><code>isValidPotion()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#setIngredients(stacks)"><code>setIngredients(stacks)</code></a></td>
+<td></td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="brewPotion()"></a>
-
-####brewPotion####
+<code>brewPotion()</code>
 
 
 <a name="canBrewPotion()"></a>
-
-####canBrewPotion####
+<code>boolean canBrewPotion()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -103,8 +101,7 @@
 </dl>
 
 <a name="canOutput()"></a>
-
-####canOutput####
+<code>boolean canOutput()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -112,13 +109,11 @@
 </dl>
 
 <a name="fillBottles()"></a>
-
-####fillBottles####
+<code>fillBottles()</code>
 
 
 <a name="getIngredients()"></a>
-
-####getIngredients####
+<code>table getIngredients()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -126,8 +121,7 @@
 </dl>
 
 <a name="getPotionEffects()"></a>
-
-####getPotionEffects####
+<code>list getPotionEffects()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -135,8 +129,7 @@
 </dl>
 
 <a name="getPotionName()"></a>
-
-####getPotionName####
+<code>string getPotionName()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -144,8 +137,7 @@
 </dl>
 
 <a name="hasBottles()"></a>
-
-####hasBottles####
+<code>boolean hasBottles()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -153,8 +145,7 @@
 </dl>
 
 <a name="hasIngredients()"></a>
-
-####hasIngredients####
+<code>boolean hasIngredients()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -162,8 +153,7 @@
 </dl>
 
 <a name="hasWater()"></a>
-
-####hasWater####
+<code>boolean hasWater()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -171,8 +161,7 @@
 </dl>
 
 <a name="isValidPotion()"></a>
-
-####isValidPotion####
+<code>boolean isValidPotion()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -180,8 +169,7 @@
 </dl>
 
 <a name="setIngredients(stacks)"></a>
-
-####setIngredients####
+<code>boolean setIngredients(stacks)</code>
 
 <dl>
 <dt>Parameters</dt>

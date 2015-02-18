@@ -10,71 +10,66 @@ This block allows you to craft items via a connected computer. The interface has
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
+<td><a href="#clear()"><code>clear()</code></a></td>
+<td>Clears the current recipe.</td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#contents()"><code>contents()</code></a></td>
+<td>Will return a table with the [`ItemStack`](ItemStack) of each item in the internal cache.</td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#craft()"><code>craft()</code></a></td>
+<td>Will try and craft one unit of the specified recipe.</td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#getRecipe()"><code>getRecipe()</code></a></td>
 <td></td>
-<td><a href="#clear()"><code>clear()</code></a> Clears the current recipe.</td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>table</td>
-<td><a href="#contents()"><code>contents()</code></a> Will return a table with the [`ItemStack`](ItemStack) of each item in the internal cache.</td>
-</tr>
-</tr>
-<tr>
-<tr>
+<td><a href="#hasIngredients()"><code>hasIngredients()</code></a></td>
 <td></td>
-<td><a href="#craft()"><code>craft()</code></a> Will try and craft one unit of the specified recipe.</td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>recipe</td>
-<td><a href="#getRecipe()"><code>getRecipe()</code></a> </td>
+<td><a href="#hasSpace()"><code>hasSpace()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#hasIngredients()"><code>hasIngredients()</code></a> </td>
+<td><a href="#hasValidRecipe()"><code>hasValidRecipe()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#hasSpace()"><code>hasSpace()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#hasValidRecipe()"><code>hasValidRecipe()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#setRecipe(recipe)"><code>setRecipe(recipe)</code></a> Will set the current recipe for this peripheral.</td>
+<td><a href="#setRecipe(recipe)"><code>setRecipe(recipe)</code></a></td>
+<td>Will set the current recipe for this peripheral.</td>
 </tr>
 </tr>
 </table>
 
-###Event Summary###
-* [crafted](#crafted)
-
-###Method Detail###
+###Method Details###
 <a name="clear()"></a>
-
-####clear####
+<code>clear()</code>
 Clears the current recipe.
 
 <a name="contents()"></a>
-
-####contents####
+<code>table contents()</code>
 Will return a table with the [`ItemStack`](ItemStack) of each item in the internal cache.
 <dl>
 <dt>Returns</dt>
@@ -82,13 +77,11 @@ Will return a table with the [`ItemStack`](ItemStack) of each item in the intern
 </dl>
 
 <a name="craft()"></a>
-
-####craft####
+<code>craft()</code>
 Will try and craft one unit of the specified recipe. The [`crafted`](#crafted) event will be fired if successful.
 
 <a name="getRecipe()"></a>
-
-####getRecipe####
+<code>recipe getRecipe()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -96,8 +89,7 @@ Will try and craft one unit of the specified recipe. The [`crafted`](#crafted) e
 </dl>
 
 <a name="hasIngredients()"></a>
-
-####hasIngredients####
+<code>boolean hasIngredients()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -105,8 +97,7 @@ Will try and craft one unit of the specified recipe. The [`crafted`](#crafted) e
 </dl>
 
 <a name="hasSpace()"></a>
-
-####hasSpace####
+<code>boolean hasSpace()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -114,8 +105,7 @@ Will try and craft one unit of the specified recipe. The [`crafted`](#crafted) e
 </dl>
 
 <a name="hasValidRecipe()"></a>
-
-####hasValidRecipe####
+<code>boolean hasValidRecipe()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -123,26 +113,12 @@ Will try and craft one unit of the specified recipe. The [`crafted`](#crafted) e
 </dl>
 
 <a name="setRecipe(recipe)"></a>
-
-####setRecipe####
+<code>boolean setRecipe(recipe)</code>
 Will set the current recipe for this peripheral.
 <dl>
 <dt>Parameters</dt>
 <dd><code>recipe</code> a table containing the definition of the recipe. The recipe can also be obtained from a connected [`RecipeStorage`](RecipeStorage) using the [`RecipeStorage.getRecipe(id)`](RecipeStorage#getRecipe(id)) method.</dd>
 <dt>Returns</dt>
 <dd> `true` if the recipe was successfully defined.</dd>
-</dl>
-
-
-###Event Detail###
-
-<a name="crafted"></a>
-
-####crafted####
-
-<dl>
-<dt>Arguments</dt>
-<dd><code>name</code> </dd>
-<dd><code>stackSize</code> </dd>
 </dl>
 

@@ -10,63 +10,62 @@
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#canEnchantItem()"><code>canEnchantItem()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>table</td>
-<td><a href="#contents()"><code>contents()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#enchantItem()"><code>enchantItem()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#getEnchantmentLevel()"><code>getEnchantmentLevel()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#getXpForLevel()"><code>getXpForLevel()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#hasItemToEnchant()"><code>hasItemToEnchant()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#hasXpForLevel()"><code>hasXpForLevel()</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
+<td><a href="#canEnchantItem()"><code>canEnchantItem()</code></a></td>
 <td></td>
-<td><a href="#setEnchantmentLevel(level)"><code>setEnchantmentLevel(level)</code></a> </td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#contents()"><code>contents()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#enchantItem()"><code>enchantItem()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#getEnchantmentLevel()"><code>getEnchantmentLevel()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#getXpForLevel()"><code>getXpForLevel()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#hasItemToEnchant()"><code>hasItemToEnchant()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#hasXpForLevel()"><code>hasXpForLevel()</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#setEnchantmentLevel(level)"><code>setEnchantmentLevel(level)</code></a></td>
+<td></td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="canEnchantItem()"></a>
-
-####canEnchantItem####
+<code>boolean canEnchantItem()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -74,8 +73,7 @@
 </dl>
 
 <a name="contents()"></a>
-
-####contents####
+<code>table contents()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -83,8 +81,7 @@
 </dl>
 
 <a name="enchantItem()"></a>
-
-####enchantItem####
+<code>boolean enchantItem()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -92,8 +89,7 @@
 </dl>
 
 <a name="getEnchantmentLevel()"></a>
-
-####getEnchantmentLevel####
+<code>number getEnchantmentLevel()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -101,8 +97,7 @@
 </dl>
 
 <a name="getXpForLevel()"></a>
-
-####getXpForLevel####
+<code>number getXpForLevel()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -110,8 +105,7 @@
 </dl>
 
 <a name="hasItemToEnchant()"></a>
-
-####hasItemToEnchant####
+<code>boolean hasItemToEnchant()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -119,8 +113,7 @@
 </dl>
 
 <a name="hasXpForLevel()"></a>
-
-####hasXpForLevel####
+<code>boolean hasXpForLevel()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -128,8 +121,7 @@
 </dl>
 
 <a name="setEnchantmentLevel(level)"></a>
-
-####setEnchantmentLevel####
+<code>setEnchantmentLevel(level)</code>
 
 <dl>
 <dt>Parameters</dt>

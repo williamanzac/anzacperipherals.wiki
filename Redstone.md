@@ -10,96 +10,92 @@
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
-<td>number</td>
-<td><a href="#getAnalogInput(side)"><code>getAnalogInput(side)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#getAnalogOutput(side)"><code>getAnalogOutput(side)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#getAnalogueInput(side, value)"><code>getAnalogueInput(side, value)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#getAnalogueOutput(side)"><code>getAnalogueOutput(side)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#getBundledInput(side)"><code>getBundledInput(side)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>number</td>
-<td><a href="#getBundledOutput(side)"><code>getBundledOutput(side)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#getInput(side)"><code>getInput(side)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>boolean</td>
-<td><a href="#getOutput(side)"><code>getOutput(side)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
+<td><a href="#getAnalogInput(side)"><code>getAnalogInput(side)</code></a></td>
 <td></td>
-<td><a href="#setAnalogOutput(side, value)"><code>setAnalogOutput(side, value)</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
+<td><a href="#getAnalogOutput(side)"><code>getAnalogOutput(side)</code></a></td>
 <td></td>
-<td><a href="#setAnalogueOutput(side, value)"><code>setAnalogueOutput(side, value)</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
+<td><a href="#getAnalogueInput(side, value)"><code>getAnalogueInput(side, value)</code></a></td>
 <td></td>
-<td><a href="#setBundledOutput(side, value)"><code>setBundledOutput(side, value)</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
+<td><a href="#getAnalogueOutput(side)"><code>getAnalogueOutput(side)</code></a></td>
 <td></td>
-<td><a href="#setOutput(side, on)"><code>setOutput(side, on)</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#testBundledInput(side, mask)"><code>testBundledInput(side, mask)</code></a> </td>
+<td><a href="#getBundledInput(side)"><code>getBundledInput(side)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#getBundledOutput(side)"><code>getBundledOutput(side)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#getInput(side)"><code>getInput(side)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#getOutput(side)"><code>getOutput(side)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#setAnalogOutput(side, value)"><code>setAnalogOutput(side, value)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#setAnalogueOutput(side, value)"><code>setAnalogueOutput(side, value)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#setBundledOutput(side, value)"><code>setBundledOutput(side, value)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#setOutput(side, on)"><code>setOutput(side, on)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#testBundledInput(side, mask)"><code>testBundledInput(side, mask)</code></a></td>
+<td></td>
 </tr>
 </tr>
 </table>
 
-###Event Summary###
-* [redstone](#redstone)
-
-###Method Detail###
+###Method Details###
 <a name="getAnalogInput(side)"></a>
-
-####getAnalogInput####
+<code>number getAnalogInput(side)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -109,8 +105,7 @@
 </dl>
 
 <a name="getAnalogOutput(side)"></a>
-
-####getAnalogOutput####
+<code>number getAnalogOutput(side)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -120,8 +115,7 @@
 </dl>
 
 <a name="getAnalogueInput(side, value)"></a>
-
-####getAnalogueInput####
+<code>number getAnalogueInput(side, value)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -132,8 +126,7 @@
 </dl>
 
 <a name="getAnalogueOutput(side)"></a>
-
-####getAnalogueOutput####
+<code>number getAnalogueOutput(side)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -143,8 +136,7 @@
 </dl>
 
 <a name="getBundledInput(side)"></a>
-
-####getBundledInput####
+<code>number getBundledInput(side)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -154,8 +146,7 @@
 </dl>
 
 <a name="getBundledOutput(side)"></a>
-
-####getBundledOutput####
+<code>number getBundledOutput(side)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -165,8 +156,7 @@
 </dl>
 
 <a name="getInput(side)"></a>
-
-####getInput####
+<code>boolean getInput(side)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -176,8 +166,7 @@
 </dl>
 
 <a name="getOutput(side)"></a>
-
-####getOutput####
+<code>boolean getOutput(side)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -187,8 +176,7 @@
 </dl>
 
 <a name="setAnalogOutput(side, value)"></a>
-
-####setAnalogOutput####
+<code>setAnalogOutput(side, value)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -197,8 +185,7 @@
 </dl>
 
 <a name="setAnalogueOutput(side, value)"></a>
-
-####setAnalogueOutput####
+<code>setAnalogueOutput(side, value)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -207,8 +194,7 @@
 </dl>
 
 <a name="setBundledOutput(side, value)"></a>
-
-####setBundledOutput####
+<code>setBundledOutput(side, value)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -217,8 +203,7 @@
 </dl>
 
 <a name="setOutput(side, on)"></a>
-
-####setOutput####
+<code>setOutput(side, on)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -227,8 +212,7 @@
 </dl>
 
 <a name="testBundledInput(side, mask)"></a>
-
-####testBundledInput####
+<code>boolean testBundledInput(side, mask)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -236,17 +220,5 @@
 <dd><code>mask</code> </dd>
 <dt>Returns</dt>
 <dd></dd>
-</dl>
-
-
-###Event Detail###
-
-<a name="redstone"></a>
-
-####redstone####
-
-<dl>
-<dt>Arguments</dt>
-<dd><code>side</code> </dd>
 </dl>
 

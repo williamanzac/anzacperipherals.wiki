@@ -10,39 +10,38 @@
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
+<td><a href="#playNote(instrument, note)"><code>playNote(instrument, note)</code></a></td>
 <td></td>
-<td><a href="#playNote(instrument, note)"><code>playNote(instrument, note)</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
+<td><a href="#playSound(sound)"><code>playSound(sound)</code></a></td>
 <td></td>
-<td><a href="#playSound(sound)"><code>playSound(sound)</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
+<td><a href="#playSound(sound, volume)"><code>playSound(sound, volume)</code></a></td>
 <td></td>
-<td><a href="#playSound(sound, volume)"><code>playSound(sound, volume)</code></a> </td>
 </tr>
 </tr>
 <tr>
 <tr>
+<td><a href="#playSound(sound, volume, pitch)"><code>playSound(sound, volume, pitch)</code></a></td>
 <td></td>
-<td><a href="#playSound(sound, volume, pitch)"><code>playSound(sound, volume, pitch)</code></a> </td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="playNote(instrument, note)"></a>
-
-####playNote####
+<code>playNote(instrument, note)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -51,8 +50,7 @@
 </dl>
 
 <a name="playSound(sound)"></a>
-
-####playSound####
+<code>playSound(sound)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -60,8 +58,7 @@
 </dl>
 
 <a name="playSound(sound, volume)"></a>
-
-####playSound####
+<code>playSound(sound, volume)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -70,8 +67,7 @@
 </dl>
 
 <a name="playSound(sound, volume, pitch)"></a>
-
-####playSound####
+<code>playSound(sound, volume, pitch)</code>
 
 <dl>
 <dt>Parameters</dt>

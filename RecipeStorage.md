@@ -10,45 +10,44 @@ This block allows you to store recipes on its internal HDD. The interface is sim
 ###Method Summary###
 <table>
 <tr>
-<th>Return Type</th>
-<th>Method and Description</th>
+<th>Method</th>
+<th>Description</th>
 </tr>
 <tr>
 <tr>
-<td>recipe</td>
-<td><a href="#getRecipe(id)"><code>getRecipe(id)</code></a> </td>
-</tr>
-</tr>
-<tr>
-<tr>
-<td>list</td>
-<td><a href="#getRecipeNames()"><code>getRecipeNames()</code></a> </td>
+<td><a href="#getRecipe(id)"><code>getRecipe(id)</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#hasValidRecipe()"><code>hasValidRecipe()</code></a> </td>
+<td><a href="#getRecipeNames()"><code>getRecipeNames()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#removeRecipe(id)"><code>removeRecipe(id)</code></a> </td>
+<td><a href="#hasValidRecipe()"><code>hasValidRecipe()</code></a></td>
+<td></td>
 </tr>
 </tr>
 <tr>
 <tr>
-<td>boolean</td>
-<td><a href="#storeRecipe()"><code>storeRecipe()</code></a> </td>
+<td><a href="#removeRecipe(name)"><code>removeRecipe(name)</code></a></td>
+<td></td>
+</tr>
+</tr>
+<tr>
+<tr>
+<td><a href="#storeRecipe()"><code>storeRecipe()</code></a></td>
+<td></td>
 </tr>
 </tr>
 </table>
 
-###Method Detail###
+###Method Details###
 <a name="getRecipe(id)"></a>
-
-####getRecipe####
+<code>recipe getRecipe(id)</code>
 
 <dl>
 <dt>Parameters</dt>
@@ -58,8 +57,7 @@ This block allows you to store recipes on its internal HDD. The interface is sim
 </dl>
 
 <a name="getRecipeNames()"></a>
-
-####getRecipeNames####
+<code>list getRecipeNames()</code>
 
 <dl>
 <dt>Returns</dt>
@@ -67,28 +65,25 @@ This block allows you to store recipes on its internal HDD. The interface is sim
 </dl>
 
 <a name="hasValidRecipe()"></a>
-
-####hasValidRecipe####
+<code>boolean hasValidRecipe()</code>
 
 <dl>
 <dt>Returns</dt>
 <dd></dd>
 </dl>
 
-<a name="removeRecipe(id)"></a>
-
-####removeRecipe####
+<a name="removeRecipe(name)"></a>
+<code>boolean removeRecipe(name)</code>
 
 <dl>
 <dt>Parameters</dt>
-<dd><code>id</code> </dd>
+<dd><code>name</code> </dd>
 <dt>Returns</dt>
 <dd></dd>
 </dl>
 
 <a name="storeRecipe()"></a>
-
-####storeRecipe####
+<code>boolean storeRecipe()</code>
 
 <dl>
 <dt>Returns</dt>
